@@ -1,0 +1,6 @@
+.git
+.github
+_cf
+wrangler.jsonc
+.assetsignore
+node_modules

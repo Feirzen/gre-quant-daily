@@ -1,0 +1,18 @@
+// Cloudflare setup for this app. Used only by Cloudflare's builds; GitHub Pages ignores it.
+// The app's files are served as-is. Only /_fh/* (settings kit + flags) runs _cf/worker.js,
+// which hands it to the Flag Hub through a private link. Deploy the flag-hub Worker first.
+{
+  "name": "gre-quant-daily",
+  "main": "_cf/worker.js",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/_fh/*"]
+  },
+  "services": [
+    { "binding": "HUB", "service": "flag-hub", "entrypoint": "Inbox" }
+  ],
+  "workers_dev": true,
+  "preview_urls": true
+}
