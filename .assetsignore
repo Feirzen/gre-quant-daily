@@ -4,3 +4,4 @@ _cf
 wrangler.jsonc
 .assetsignore
 node_modules
+.wrangler
