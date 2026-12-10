@@ -13,6 +13,12 @@
   "services": [
     { "binding": "HUB", "service": "flag-hub", "entrypoint": "Inbox" }
   ],
+  // Branch previews (night shift proposals) reach the live Flag Hub the same way.
+  "previews": {
+    "services": [
+      { "binding": "HUB", "service": "flag-hub", "entrypoint": "Inbox" }
+    ]
+  },
   "workers_dev": true,
   "preview_urls": true
 }
